@@ -36,7 +36,8 @@
 ---
 
 > [!IMPORTANT]
-> **WatKLOK (UnTitles)** is a fully open-source project developed and maintained by a single person. The release of fixes and new features depends on the author's available time.
+> **WatKLOK** is a fully open-source project developed and maintained by a single person. The release of fixes and new features depends on the author's available time.   
+> Join for testing [here](https://discord.gg/qMf2Sv3)!!!
 
 > [!NOTE]
 > WatKLOK is a **single native Rust binary**. It no longer requires Node.js, Bun, npm or N-API bindings. The only external runtime dependency is **FFmpeg**.
@@ -137,7 +138,6 @@ Data flow for one track:
 
 > [!WARNING]
 > When using a proxy, keep in mind that **FFmpeg** does not support the **SOCKS** protocol. HTTP requests of the bot itself can use SOCKS, but for FFmpeg use an HTTP proxy or **[STH](https://github.com/SNIPPIK/SHS)**.
-
 ---
 
 ## 🎵 [Audio](https://www.youtube.com/watch?v=CvwyNO9-4bM)
@@ -153,7 +153,6 @@ Data flow for one track:
 > WatKLOK cannot guarantee that no packets will be lost after audio data is sent to Discord.
 >
 > Packet loss can occur anywhere between the bot, Discord servers and the client. UDP and Discord's network infrastructure make it impossible to eliminate completely. Losses that originate inside the bot's own pipeline are not hidden behind "network problems" — the playback state is shown in the current track message.
-
 ---
 
 ## 📚 Commands
@@ -199,8 +198,8 @@ Data flow for one track:
 
 ```shell
 # 1. Clone the repository
-git clone https://github.com/SNIPPIK/UnTitles
-cd UnTitles
+git clone https://github.com/SNIPPIK/WatKLOK
+cd WatKLOK
 
 # 2. Configure the environment
 cp .env.custom .env
@@ -222,6 +221,15 @@ A system-wide FFmpeg installation is **not required**. The first working candida
 4. `ffmpeg` from `PATH`
 
 If none of them works, the bot exits at startup with `FFmpeg not found`.
+
+---
+
+## Performance
+> [!TIP]
+> When playing audio on 1 server
+| Test machine | Example |
+|:------:|:------:|
+| [<img alt="Machine" width="400px" src=".github/images/perfomance/cpu.png" />]() | [<img alt="example" width="400px" src=".github/images/perfomance/example.png" />]() |
 
 ---
 

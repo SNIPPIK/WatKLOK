@@ -36,7 +36,8 @@
 ---
 
 > [!IMPORTANT]
-> **WatKLOK (UnTitles)** — полностью открытый проект, который разрабатывается и поддерживается одним человеком. Выпуск исправлений и новых возможностей зависит от свободного времени автора.
+> **WatKLOK** — полностью открытый проект, который разрабатывается и поддерживается одним человеком. Выпуск исправлений и новых возможностей зависит от свободного времени автора.   
+> Присоединяйтесь к тестированию [тут](https://discord.gg/qMf2Sv3)!!!
 
 > [!NOTE]
 > WatKLOK — **единый нативный Rust-бинарник**. Node.js, Bun, npm и N-API-биндинги больше не нужны. Единственная внешняя зависимость времени выполнения — **FFmpeg**.
@@ -199,8 +200,8 @@ flowchart LR
 
 ```shell
 # 1. Клонируем репозиторий
-git clone https://github.com/SNIPPIK/UnTitles
-cd UnTitles
+git clone https://github.com/SNIPPIK/WatKLOK
+cd WatKLOK
 
 # 2. Настраиваем окружение
 cp .env.custom .env
@@ -222,6 +223,15 @@ cargo run --release
 4. `ffmpeg` из `PATH`
 
 Если ни один не подходит, бот завершится при старте с ошибкой `FFmpeg not found`.
+
+---
+
+## Производительность
+> [!TIP]
+> При проигрывании на 1 сервере
+| Тестовая машина| Пример |
+|:------:|:------:|
+| [<img alt="Machine" width="400px" src=".github/images/perfomance/cpu.png" />]() | [<img alt="example" width="400px" src=".github/images/perfomance/example.png" />]() |
 
 ---
 
