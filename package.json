@@ -32,16 +32,16 @@
     "binaryName": "watklok"
   },
   "dependencies": {
-    "discord-api-types": "^0.38.57",
-    "dotenv": "^18.0.9",
+    "discord-api-types": "^0.38.64",
+    "dotenv": "^18.0.10",
     "http-proxy-agent": "^9.1.0",
-    "seyfert": "^5.2.1",
+    "seyfert": "^6.1.0",
     "socks-proxy-agent": "^10.1.0"
   },
   "devDependencies": {
-    "@napi-rs/cli": "^3.10.9",
-    "@types/node": "^26.6.6",
-    "typescript": "^7.0.2"
+    "@napi-rs/cli": "^3.12.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   },
   "scripts": {
     "start": "node    --expose-gc ./build/src/index.js",
